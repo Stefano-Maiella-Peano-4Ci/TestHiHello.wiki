@@ -1,4 +1,4 @@
-# |_TEST HI HELLO__|
+# |_TEST HI HELLO_|
 
 Questo è l'esercizio sui thread svolto in classe.
 
